@@ -15,6 +15,7 @@ export default defineConfig({
           { text: 'Overview', link: '/applications' },
           { text: 'Seattle', link: '/applications/seattle' },
           { text: 'Places', link: '/applications/places' },
+          { text: 'My Places', link: '/applications/my_places' },
           { text: 'Core', link: '/applications/core/index.md' },
         ]
       },
@@ -29,6 +30,7 @@ export default defineConfig({
           { text: 'Overview', link: '/applications' },
           { text: 'Seattle', link: '/applications/seattle/index.md' },
           { text: 'Places', link: '/applications/places/index.md' },
+          { text: 'My Places', link: '/applications/my_places/index.md' },
           { text: 'Core', link: '/applications/core/index.md' },
         ]
       },
