@@ -11,14 +11,6 @@ from .models import Type, Place, Tag
 fake = Faker()
 
 
-def realistic_rating():
-    raw = np.random.normal(loc=4.0, scale=0.6)
-    return round(max(1.0, min(5.0, raw)), 1)
-
-
-def realistic_review_count():
-    return max(1, int(np.random.lognormal(mean=4.5, sigma=1.2)))
-
 
 def coordinates_on_land(country_code=None):
     if country_code:
@@ -74,8 +66,6 @@ class PlaceFactory(DjangoModelFactory):
     name = factory.LazyAttribute(lambda _: fake.company() if fake.boolean() else fake.street_name())
     description = factory.LazyAttribute(lambda _: fake.paragraph(nb_sentences=3))
     type = factory.SubFactory(TypeFactory)
-    rating = factory.LazyFunction(realistic_rating)
-    review_count = factory.LazyFunction(realistic_review_count)
     phone = fake.phone_number()
     verified = random.random() > 0.25
     website = factory.LazyAttribute(lambda o: '%s.com' % o.name)

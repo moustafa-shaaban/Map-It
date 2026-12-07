@@ -15,6 +15,7 @@ urlpatterns = [
     path("", TemplateView.as_view(template_name="pages/home.html"), name="home"),
     path('seattle/', include('backend.seattle.urls')),
     path('places/', include('backend.places.urls')),
+    path('myplaces/', include('backend.my_places.urls')),
     path(
         "about/",
         TemplateView.as_view(template_name="pages/about.html"),

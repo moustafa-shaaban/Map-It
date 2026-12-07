@@ -25,10 +25,16 @@
   <link href="{% static 'css/project.css' %}" rel="stylesheet" />
 {% endcompress %}
 
-
+<link rel="stylesheet" href="{% static 'css/leaflet.css' %}">
+<link rel="stylesheet" href="{% static 'css/select2.min.css' %}">
+<link rel="stylesheet" href="{% static 'css/select2-bootstrap-5-theme.min.css' %}">
+<link rel="stylesheet" href="{% static 'css/Control.Geocoder.css' %}">
+<link rel="stylesheet" href="{% static 'css/L.Control.Locate.min.css' %}">
+<link rel="stylesheet" href="{% static 'css/MarkerCluster.Default.css' %}">
+<link rel="stylesheet" href="{% static 'css/sweetalert2.min.css' %}">
+    
 {% endblock css %}
-<!-- Le javascript
-    ================================================== -->
+
 {# Placed at the top of the document so pages load faster with defer #}
 {% block javascript %}
 
@@ -36,6 +42,15 @@
 <!-- Bootstrap JS -->
 <!-- Your JS files -->
 <script nonce="{{ csp_nonce }}" src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+<script src="{% static 'js/leaflet.js' %}"></script> 
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/select2.min.js' %}"></script>
+<script src="{% static 'js/vue.global.js' %}"></script>
+<script src="{% static 'js/sweetalert2.all.min.js' %}"></script>
+<script src="{% static 'js/purify.min.js' %}"></script>
+<script src="{% static 'js/leaflet.markercluster.js' %}"></script>
+<script src="{% static 'js/L.Control.Locate.min.js' %}"></script>
+<script src="{% static 'js/Control.Geocoder.js' %}"></script>
 
 
 {% compress js %}
@@ -47,7 +62,7 @@
 
 {% endblock javascript %}
 </head>
-<body class="{% block bodyclass %}{% endblock bodyclass %}">
+<body hx-headers='{"x-csrftoken": "{{ csrf_token }}"}' class="{% block bodyclass %}{% endblock bodyclass %}">
   {% include 'header.html' %}
   
   {% block body %}

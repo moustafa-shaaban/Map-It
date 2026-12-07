@@ -15,6 +15,10 @@ hero:
       link: ./places/index.md
 
     - theme: alt
+      text: My Places
+      link: ./my_places/index.md
+
+    - theme: alt
       text: Core
       link: ./core/index.md
 

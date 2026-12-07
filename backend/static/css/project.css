@@ -11,3 +11,129 @@
   background-color: #f2dede;
   border-color: #eed3d7;
 }
+
+ins {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-selection,
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-dropdown,
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-dropdown
+  .select2-search
+  .select2-search__field {
+  color: var(--bs-body-color) !important;
+  background-color: var(--bs-body-bg) !important;
+  border-color: var(--bs-border-color) !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-results__option--highlighted {
+  background-color: var(--bs-primary) !important;
+  color: white !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-selection--single
+  .select2-selection__rendered {
+  color: var(--bs-body-color) !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-selection--multiple
+  .select2-selection__rendered {
+  color: var(--bs-body-color) !important;
+  background-color: var(--bs-body-bg) !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-selection--multiple
+  .select2-selection__choice {
+  background-color: var(--bs-secondary-bg) !important;
+  border-color: var(--bs-border-color) !important;
+  color: var(--bs-body-color) !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-selection--multiple
+  .select2-selection__choice__remove {
+  color: var(--bs-secondary-color) !important;
+  border-color: var(--bs-border-color) !important;
+}
+
+[data-bs-theme="dark"]
+  .select2-container--bootstrap-5
+  .select2-selection--multiple
+  .select2-selection__choice__remove:hover {
+  background-color: var(--bs-danger) !important;
+  color: white !important;
+}
+
+ .map-container {
+    height: 550px;
+    width: 100%;
+  }
+
+  .popup-content {
+    min-width: 220px;
+    line-height: 1.5;
+  }
+
+  [v-cloak] {
+    display: none;
+  }
+
+  .popup-card {
+    font-family: system-ui, sans-serif;
+    min-width: 220px;
+    max-width: 280px;
+    padding: 10px;
+  }
+
+  .popup-header {
+    margin-bottom: 6px;
+  }
+
+  .popup-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .popup-type {
+    display: inline-block;
+    font-size: 12px;
+    color: #666;
+  }
+
+  .popup-body {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #444;
+  }
+
+  .popup-coords {
+    margin: 0;
+    font-size: 12px;
+    color: #888;
+  }
+
+  .popup-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .popup-actions .btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 4px 6px;
+    font-size: 12px;
+  }

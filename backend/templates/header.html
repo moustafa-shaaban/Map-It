@@ -1,6 +1,6 @@
 {% load static i18n %}
-<header class="pb-5">
-    <nav class="navbar bg-body-tertiary navbar-expand-lg fixed-top">
+<header class="pb-5 mb-5">
+    <nav class="navbar bg-body-tertiary navbar-expand-lg fixed-top mb-3">
 
     <div class="container-fluid">
 
@@ -56,6 +56,16 @@
                 <li><a class="dropdown-item" href="{% url 'places:place-list-view' %}">Places</a></li>
                 <li><hr class="dropdown-divider"></li>
                 <li><a class="dropdown-item" href="{% url 'places:places-map' %}">Map</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                My Places
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="{% url 'category-list' %}">My Categories</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="{% url 'place-list' %}">My Places</a></li>
               </ul>
             </li>
             {% endif %}

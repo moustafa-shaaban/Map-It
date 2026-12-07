@@ -115,6 +115,7 @@ THIRD_PARTY_APPS = [
     "reversion",
     "django_htmx",
     "import_export",
+    "neapolitan",
 ]
 
 LOCAL_APPS = [
@@ -122,6 +123,7 @@ LOCAL_APPS = [
     "backend.core",
     "backend.seattle",
     "backend.places",
+    "backend.my_places",
     # Your stuff: custom apps go here
 ]
 # https://docs.djangoproject.com/en/dev/ref/settings/#installed-apps

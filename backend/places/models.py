@@ -5,26 +5,7 @@ from django.utils.encoding import force_str
 from django.utils.text import slugify
 from django.conf import settings
 
-def normalize_text(text, allow_unicode=False):
-    """
-    Enhanced normalization for uniqueness and security.
-    """
-    text = force_str(text or "")
-    
-    # 1. Handle Unicode: If allow_unicode is False, it converts 'café' to 'cafe'
-    # Django's slugify handles the NFKD normalization and stripping of non-ascii 
-    # more robustly than a manual re.sub.
-    text = slugify(text, allow_unicode=allow_unicode)
-    
-    # 2. Manual refinements (if you specifically need / and spaces preserved)
-    # Note: slugify replaces spaces with dashes. If you want spaces, 
-    # we swap them back.
-    text = text.replace('-', ' ')
-    
-    # 3. Security: Prevent "Hidden" characters
-    # Some unicode characters look like spaces but aren't. 
-    # .split() handles all whitespace types (tabs, newlines, etc.)
-    return " ".join(text.split()).lower().strip()
+from backend.core.utils import normalize_text
 
 
 class Type(models.Model):
