@@ -1,0 +1,102 @@
+// app global css
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+
+  --card: #ffffff;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #a1a1aa;
+
+  --radius: 0.625rem;
+}
+
+body.body--dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+
+  --card: #09090b;
+  --muted: #27272a;
+  --muted-foreground: #a1a1aa;
+
+  --border: #27272a;
+  --input: #27272a;
+  --ring: #71717a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+  letter-spacing: -0.015em;
+}
+
+// Cards
+.q-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+// Inputs
+.q-field--outlined .q-field__control {
+  border-radius: 8px;
+}
+
+.q-field--outlined .q-field__control:before {
+  border-color: var(--input);
+}
+
+.q-field--outlined .q-field__control:hover:before {
+  border-color: var(--ring);
+}
+
+// Buttons
+.q-btn {
+  border-radius: 8px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  box-shadow: none;
+}
+
+// Dialogs
+.q-dialog__inner > div {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+// Menus
+.q-menu {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 8%);
+}
+
+// Separators
+.q-separator {
+  background: var(--border);
+}
+
+// Tables
+.q-table th {
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+.q-table tbody td {
+  border-color: var(--border);
+}
+
+.q-table__card {
+  box-shadow: none;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
